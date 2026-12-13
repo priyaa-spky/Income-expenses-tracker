@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d0ece1c9;
+    margin: 0;
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+}
+
+/* LEFT SIDE */
+
+.summary {
+    width: 60%;
+    background-color: rgb(199, 228, 200);
+    padding: 25px;
+    border-radius: 50px;
+}
+
+/* RIGHT SIDE */
+
+.transaction {
+    width: 60%;
+    background-color: rgb(199, 228, 200);
+    padding: 25px;
+    border-radius: 50px;
+}
+
+.box {
+    background-color: #e3eceb;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.box p {
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(31, 143, 31);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #b3d0ae;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #277e47;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #11583e;
+}
+
+/* TRANSACTION HISTORY */
+
+.history {
+    background-color: rgb(199, 228, 200);;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .summary,
+    .transaction {
+        width: auto;
+    }
+
+}
